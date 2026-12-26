@@ -1,0 +1,26 @@
+name: unzip-data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract data
+        run: |
+          set -e
+          mkdir -p words songs /tmp/w /tmp/s
+          unzip -o kpop-data-words.zip -d /tmp/w
+          unzip -o kpop-data-songs.zip -d /tmp/s
+          find /tmp/w -name '*.json' -exec cp {} words/ \;
+          find /tmp/s -name '*.json' -exec cp {} songs/ \;
+          ls words
+          ls songs
+          rm -f kpop-data-words.zip kpop-data-songs.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract words and songs data"
+          git push
