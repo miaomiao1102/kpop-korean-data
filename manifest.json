@@ -1,0 +1,414 @@
+{
+ "name": "kpop-korean-data",
+ "version": 1,
+ "words": {
+  "count": 20000,
+  "shards": 32,
+  "hash": "fnv1a32(utf8(lemma)) % 32",
+  "files": [
+   {
+    "file": "words/shard-00.json",
+    "count": 611,
+    "bytes": 537704,
+    "gzip_bytes": 69245
+   },
+   {
+    "file": "words/shard-01.json",
+    "count": 629,
+    "bytes": 547737,
+    "gzip_bytes": 71650
+   },
+   {
+    "file": "words/shard-02.json",
+    "count": 637,
+    "bytes": 555220,
+    "gzip_bytes": 72957
+   },
+   {
+    "file": "words/shard-03.json",
+    "count": 626,
+    "bytes": 544734,
+    "gzip_bytes": 71974
+   },
+   {
+    "file": "words/shard-04.json",
+    "count": 663,
+    "bytes": 580525,
+    "gzip_bytes": 76508
+   },
+   {
+    "file": "words/shard-05.json",
+    "count": 649,
+    "bytes": 555211,
+    "gzip_bytes": 73425
+   },
+   {
+    "file": "words/shard-06.json",
+    "count": 608,
+    "bytes": 534359,
+    "gzip_bytes": 69423
+   },
+   {
+    "file": "words/shard-07.json",
+    "count": 612,
+    "bytes": 532677,
+    "gzip_bytes": 70647
+   },
+   {
+    "file": "words/shard-08.json",
+    "count": 614,
+    "bytes": 539329,
+    "gzip_bytes": 71022
+   },
+   {
+    "file": "words/shard-09.json",
+    "count": 631,
+    "bytes": 551832,
+    "gzip_bytes": 72755
+   },
+   {
+    "file": "words/shard-10.json",
+    "count": 606,
+    "bytes": 531352,
+    "gzip_bytes": 69891
+   },
+   {
+    "file": "words/shard-11.json",
+    "count": 608,
+    "bytes": 536840,
+    "gzip_bytes": 70669
+   },
+   {
+    "file": "words/shard-12.json",
+    "count": 582,
+    "bytes": 510499,
+    "gzip_bytes": 66085
+   },
+   {
+    "file": "words/shard-13.json",
+    "count": 673,
+    "bytes": 586341,
+    "gzip_bytes": 76956
+   },
+   {
+    "file": "words/shard-14.json",
+    "count": 648,
+    "bytes": 570590,
+    "gzip_bytes": 73792
+   },
+   {
+    "file": "words/shard-15.json",
+    "count": 664,
+    "bytes": 580578,
+    "gzip_bytes": 75987
+   },
+   {
+    "file": "words/shard-16.json",
+    "count": 638,
+    "bytes": 558323,
+    "gzip_bytes": 73570
+   },
+   {
+    "file": "words/shard-17.json",
+    "count": 634,
+    "bytes": 549573,
+    "gzip_bytes": 71641
+   },
+   {
+    "file": "words/shard-18.json",
+    "count": 614,
+    "bytes": 535536,
+    "gzip_bytes": 70195
+   },
+   {
+    "file": "words/shard-19.json",
+    "count": 603,
+    "bytes": 526407,
+    "gzip_bytes": 69592
+   },
+   {
+    "file": "words/shard-20.json",
+    "count": 603,
+    "bytes": 527195,
+    "gzip_bytes": 68766
+   },
+   {
+    "file": "words/shard-21.json",
+    "count": 696,
+    "bytes": 598302,
+    "gzip_bytes": 78400
+   },
+   {
+    "file": "words/shard-22.json",
+    "count": 613,
+    "bytes": 534047,
+    "gzip_bytes": 70095
+   },
+   {
+    "file": "words/shard-23.json",
+    "count": 636,
+    "bytes": 555189,
+    "gzip_bytes": 72606
+   },
+   {
+    "file": "words/shard-24.json",
+    "count": 581,
+    "bytes": 509241,
+    "gzip_bytes": 66715
+   },
+   {
+    "file": "words/shard-25.json",
+    "count": 664,
+    "bytes": 580563,
+    "gzip_bytes": 75167
+   },
+   {
+    "file": "words/shard-26.json",
+    "count": 587,
+    "bytes": 509574,
+    "gzip_bytes": 67248
+   },
+   {
+    "file": "words/shard-27.json",
+    "count": 630,
+    "bytes": 547226,
+    "gzip_bytes": 72046
+   },
+   {
+    "file": "words/shard-28.json",
+    "count": 620,
+    "bytes": 541906,
+    "gzip_bytes": 71043
+   },
+   {
+    "file": "words/shard-29.json",
+    "count": 620,
+    "bytes": 538679,
+    "gzip_bytes": 70023
+   },
+   {
+    "file": "words/shard-30.json",
+    "count": 585,
+    "bytes": 514426,
+    "gzip_bytes": 67362
+   },
+   {
+    "file": "words/shard-31.json",
+    "count": 615,
+    "bytes": 541646,
+    "gzip_bytes": 71014
+   }
+  ]
+ },
+ "songs": {
+  "count": 10000,
+  "shards": 20,
+  "rule": "shard = floor((batch-1)/5), batch from songs/index.json",
+  "index": "songs/index.json",
+  "files": [
+   {
+    "file": "songs/shard-00.json",
+    "batches": [
+     1,
+     5
+    ],
+    "count": 500,
+    "bytes": 1284558,
+    "gzip_bytes": 151659
+   },
+   {
+    "file": "songs/shard-01.json",
+    "batches": [
+     6,
+     10
+    ],
+    "count": 500,
+    "bytes": 1520290,
+    "gzip_bytes": 150657
+   },
+   {
+    "file": "songs/shard-02.json",
+    "batches": [
+     11,
+     15
+    ],
+    "count": 500,
+    "bytes": 1605391,
+    "gzip_bytes": 143840
+   },
+   {
+    "file": "songs/shard-03.json",
+    "batches": [
+     16,
+     20
+    ],
+    "count": 500,
+    "bytes": 1513867,
+    "gzip_bytes": 139498
+   },
+   {
+    "file": "songs/shard-04.json",
+    "batches": [
+     21,
+     25
+    ],
+    "count": 500,
+    "bytes": 1731419,
+    "gzip_bytes": 145747
+   },
+   {
+    "file": "songs/shard-05.json",
+    "batches": [
+     26,
+     30
+    ],
+    "count": 500,
+    "bytes": 1592126,
+    "gzip_bytes": 132714
+   },
+   {
+    "file": "songs/shard-06.json",
+    "batches": [
+     31,
+     35
+    ],
+    "count": 500,
+    "bytes": 1623156,
+    "gzip_bytes": 133722
+   },
+   {
+    "file": "songs/shard-07.json",
+    "batches": [
+     36,
+     40
+    ],
+    "count": 500,
+    "bytes": 1625038,
+    "gzip_bytes": 131069
+   },
+   {
+    "file": "songs/shard-08.json",
+    "batches": [
+     41,
+     45
+    ],
+    "count": 500,
+    "bytes": 1529707,
+    "gzip_bytes": 141131
+   },
+   {
+    "file": "songs/shard-09.json",
+    "batches": [
+     46,
+     50
+    ],
+    "count": 500,
+    "bytes": 1626853,
+    "gzip_bytes": 131029
+   },
+   {
+    "file": "songs/shard-10.json",
+    "batches": [
+     51,
+     55
+    ],
+    "count": 500,
+    "bytes": 1381563,
+    "gzip_bytes": 121376
+   },
+   {
+    "file": "songs/shard-11.json",
+    "batches": [
+     56,
+     60
+    ],
+    "count": 500,
+    "bytes": 1432789,
+    "gzip_bytes": 126272
+   },
+   {
+    "file": "songs/shard-12.json",
+    "batches": [
+     61,
+     65
+    ],
+    "count": 500,
+    "bytes": 1372466,
+    "gzip_bytes": 119683
+   },
+   {
+    "file": "songs/shard-13.json",
+    "batches": [
+     66,
+     70
+    ],
+    "count": 500,
+    "bytes": 1371414,
+    "gzip_bytes": 119588
+   },
+   {
+    "file": "songs/shard-14.json",
+    "batches": [
+     71,
+     75
+    ],
+    "count": 500,
+    "bytes": 1414990,
+    "gzip_bytes": 132446
+   },
+   {
+    "file": "songs/shard-15.json",
+    "batches": [
+     76,
+     80
+    ],
+    "count": 500,
+    "bytes": 1567430,
+    "gzip_bytes": 118160
+   },
+   {
+    "file": "songs/shard-16.json",
+    "batches": [
+     81,
+     85
+    ],
+    "count": 500,
+    "bytes": 1528893,
+    "gzip_bytes": 76856
+   },
+   {
+    "file": "songs/shard-17.json",
+    "batches": [
+     86,
+     90
+    ],
+    "count": 500,
+    "bytes": 1400095,
+    "gzip_bytes": 126104
+   },
+   {
+    "file": "songs/shard-18.json",
+    "batches": [
+     91,
+     95
+    ],
+    "count": 500,
+    "bytes": 1389592,
+    "gzip_bytes": 117673
+   },
+   {
+    "file": "songs/shard-19.json",
+    "batches": [
+     96,
+     100
+    ],
+    "count": 500,
+    "bytes": 1452489,
+    "gzip_bytes": 129604
+   }
+  ]
+ },
+ "caveat": "songs key_words are core-word contextual glosses by theme, not full verified lyric lines (status key_words_done_full_lines_pending)",
+ "base_url": "https://cdn.jsdelivr.net/gh/miaomiao1102/kpop-korean-data@main",
+ "storage": "GitHub repo miaomiao1102/kpop-korean-data served via jsDelivr CDN (also raw.githubusercontent.com)"
+}
